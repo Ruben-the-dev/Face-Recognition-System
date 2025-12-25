@@ -17,7 +17,11 @@ Ce projet est un système de reconnaissance faciale intelligent combinant la pui
 - **Entraînement IA** (`trainer.py`) : Création du modèle basé sur TensorFlow.
 - **Identification en temps réel** (`recognizer.py`) : Reconnaissance avec score de confiance.
 
-> ⚠️ **Note sur la confidentialité** : Le dossier `dataset` (contenant les images sources) est exclu de ce dépôt pour protéger la vie privée. Vous devez générer votre propre dataset pour utiliser le système.
+> ⚠️ **Note sur la confidentialité** : Le dossier `dataset` est exclu pour protéger la vie privée. Générez votre propre dataset pour utiliser le système.
+
+## 👨‍💻 Développé par **Ruben Mwanza**
+**Ingénieur Backend & DevOps** | **Expertise** : Algorithmique, Deep Learning, Python, Architecture système.  
+📩 **Email** : [rubenthedevs@gmail.com](mailto:rubenthedevs@gmail.com) | 📍 **Kinshasa, RDC**
 
 ## 🛠️ Installation
 ```bash
